@@ -12,5 +12,5 @@ The program asserts the gate before writing: a single sentence of at
 most 25 words and 160 characters, UTF-8, exactly one trailing newline,
 no BOM — then reads the file back and verifies it byte for byte.
 Python 3 standard library only; deterministic, no network. The tip
-picks the laundry chair — the universal adult furniture compromise —
-and turns once, in loading-screen voice.
+treats the banking app as the boss fight it is: the one adult screen
+where checking first and saving later is exactly backwards.
