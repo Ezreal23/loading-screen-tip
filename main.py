@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Tip: The laundry chair is not a wardrobe, but at this point "
-    "negotiating with it counts as a personality."
+    "Tip: Save your game before opening the banking app; "
+    "some boss fights check your balance first."
 )
 
 
